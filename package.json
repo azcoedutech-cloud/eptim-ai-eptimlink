@@ -1,0 +1,24 @@
+{
+  "name": "eptimlink",
+  "productName": "EptimLink",
+  "version": "0.1.0",
+  "description": "Arduino bridge for ViBlock",
+  "main": "src/main.js",
+  "author": "EPTIM AI SDN. BHD.",
+  "scripts": {
+    "prepare": "node scripts/prepare-arduino.js",
+    "start": "electron .",
+    "build": "electron-builder --win",
+    "dist": "npm run prepare && npm run build",
+    "gen-icon": "node scripts/gen-icon.js"
+  },
+  "devDependencies": {
+    "electron": "^30.0.0",
+    "electron-builder": "^24.13.0",
+    "unzipper": "^0.10.14"
+  },
+  "dependencies": {
+    "ws": "^8.16.0",
+    "serialport": "^12.0.0"
+  }
+}

@@ -1,0 +1,31 @@
+appId: ai.eptim.eptimlink
+productName: EptimLink
+directories:
+  output: dist
+files:
+  - src/**/*
+  - package.json
+  - node_modules/**/*
+  - "!node_modules/**/{README.md,LICENSE,*.ts}"
+extraResources:
+  - from: resources/arduino-cli.exe
+    to: arduino-cli.exe
+  - from: resources/arduino-data
+    to: arduino-data
+  - from: resources/icon.ico
+    to: icon.ico
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+    - target: portable
+      arch: [x64]
+  icon: resources/icon.ico
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: EptimLink
+portable:
+  artifactName: EptimLink-${version}-portable.exe

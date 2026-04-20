@@ -1,0 +1,12 @@
+﻿node_modules/
+resources/arduino-cli.exe
+resources/arduino-cli.zip
+resources/arduino-data/
+dist/
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.local
+.vscode/
+.idea/
